@@ -11,11 +11,19 @@ Here's what you should understand by the end of the midterm. You should know ...
 ## Attach the dataset
 
 Use Observable's `FileAttachment()` to attach the `pb.txt` file with the `.text()` function.
+```js
+const pbText = FileAttachment("./../data/pb.txt").text()
+```
+```js
+pbText.length
+```
 
 **QUESTIONS**: 
 
 1. What data type does your attached `pb.txt` file become?
+   1. A string!
 2. How many characters are in the `pb.txt` file? HINT: Use the `.length` method.
+   1. 27,169
 
 ## Counting Matched Strings
 
