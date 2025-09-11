@@ -15,7 +15,7 @@ Use Observable's `FileAttachment()` to attach the `pb.txt` file with the `.text(
 const pbText = FileAttachment("./../data/pb.txt").text()
 ```
 ```js
-pbText.length
+pbText
 ```
 
 **QUESTIONS**: 
@@ -34,7 +34,22 @@ Write a function that will:
 1. Split a large String by a single whitespace;
 2. Use an input String, e.g., `"basketball"`, to match against Strings in the split String; and
 3. Return the total amount of matches as Number.
-
+```js
+const splitCounter = (fileName, inputString) => {
+  let splitFile = fileName.split(" ")
+  let count = 0
+  for (const word of splitFile) {
+    if (word == inputString) {
+      count +=1
+    }
+  }
+ return count
+}
+```
+```js
+let stringCount = splitCounter(pbText, "basketball")
+// console.log(stringCount)
+```
 ## Set of Match Info
 
 Iterate on the previous function by writing a new function that returns a single object with the following properties:
@@ -47,3 +62,31 @@ Iterate on the previous function by writing a new function that returns a single
       ```javascript
       [ "top basketball award", "womens basketball player", ... ]
       ```
+
+```js
+const countObject = (fileName, inputString) => {
+  let splitFile = fileName.split(" ")
+  let count = 0
+  let matchArray = []
+  for (const word of splitFile) {
+    if (word == inputString) {
+      count +=1
+    }
+  }
+ for (let i in splitFile) {
+  if (splitFile[i] == inputString) {
+    let pushString = splitFile[i-1] + " " + splitFile[i] + " " + splitFile[i+1]
+    // console.log(pushString)
+    matchArray.push(pushString)
+    // console.log(matchArray)
+  }
+ }
+ let matchObject = {
+  keyword: inputString,
+  totalMatches: count,
+  matches: matchArray,
+ }
+return matchObject
+}
+console.log(countObject(pbText, "basketball"))
+```
