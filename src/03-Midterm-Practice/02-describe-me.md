@@ -14,17 +14,73 @@ In small groups of 3-4 people, work through the following sections that ask you 
 
 Create a variable that is assigned a String that describes this image in 1-2 sentences.
 
+```js
+let photoDesc = "Eight blue eyes stare at me."
+```
+```js
+photoDesc
+```
+
 ## 2. Array
 
 Create a variable that is assigned to an Array that has 4 or more values to describe this image.
 
+```js
+let kittenNames = ["Spoon", "Spatula", "Fork", "Knife",]
+```
+```js
+kittenNames
+```
 ## 3. Object
 
 Create a variable that is assigned 1 object with at least 4 key-value pairs.
+```js
+let spoonCat = {
+  name: "Spoon",
+  eyeColor: "blue",
+  furColor: "grey tabby",
+  positionLTR: 0,
+}
+```
+```js
+spoonCat
+```
 
 ## 4. Array of Objects
 
 Create a variable that is assigned an Array with 4 objects that represent each kitten. Make sure that each kitten object shares the same keys.
+
+```js
+let kittens =[ 
+  {
+    name: "Spoon",
+    eyeColor: "blue",
+    furColor: "grey tabby",
+    positionLTR: 0,
+  },
+  {
+    name: "Spatula",
+    eyeColor: "blue",
+    furColor: "orange tabby",
+    positionLTR: 1,
+  },
+  {
+    name: "Fork",
+    eyeColor: "blue",
+    furColor: "grey tabby",
+    positionLTR: 2,
+  },
+  {
+    name: "Knife",
+    eyeColor: "blue",
+    furColor: "grey tabby",
+    positionLTR: 3,
+  },
+]
+```
+```js
+kittens
+```
 
 ## Helpful Transformative Methods in JS
 
@@ -32,24 +88,13 @@ We should remember a few useful methods, when working with the above types of da
 
 ### Strings
 
-```javascript
-/**
- * Strings:
- * concatenation, .charAt(), .slice(), .slice()
-**/
-```
+
 ### Arrays
 
-```javascript
-/**
- * Arrays:
- * Using index position, .push(), for loops, .map()
-**/
-```
 
 ### Objects
 
-```javascript
+```js
 /**
  * Objects:
  * Accessing values with keys; Adding new properties (key-value pairs)
@@ -58,11 +103,3 @@ We should remember a few useful methods, when working with the above types of da
 
 ### Array of Objects
 
-```javascript
-/**
- * Array of Objects:
- * Looping through and accessing properties with keys;
- * Adding new props;
- * Difference between .map() and for loops
-**/
-```
