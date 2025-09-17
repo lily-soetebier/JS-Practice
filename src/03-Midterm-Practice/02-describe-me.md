@@ -76,6 +76,7 @@ let kittens =[
     furColor: "grey tabby",
     positionLTR: 3,
   },
+  
 ]
 ```
 ```js
@@ -87,10 +88,29 @@ kittens
 We should remember a few useful methods, when working with the above types of data. Let's practice some of them together:
 
 ### Strings
-
+```js
+photoDesc
+```
+```js
+```
 
 ### Arrays
+```js
+kittenNames.map(
+  //accessor function
+  (name) => {
+    console.log(name)
+    return "name: " + name
+  }
+)
+//assumes that there will always be a returned value for each initial item; this means that if there is a conditional and something doesn't meet the condition, it will return undefined in that spot rather than leaving it blank (which a for loop would do)
 
+// maps will help you to manipulate items in the array
+
+```
+```js
+kittenNames
+```
 
 ### Objects
 
@@ -99,7 +119,12 @@ We should remember a few useful methods, when working with the above types of da
  * Objects:
  * Accessing values with keys; Adding new properties (key-value pairs)
 **/
+let keyColor = "furColor"
+
 ```
-
+```js
+spoonCat[keyColor]
+```
 ### Array of Objects
-
+```js
+```
